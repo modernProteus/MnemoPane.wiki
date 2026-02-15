@@ -1,5 +1,3 @@
-# 🪟 MnemoPane Wiki
-
 Welcome to **MnemoPane** — a quiet window into memory.
 
 MnemoPane is a low-power, Wi-Fi enabled e-paper picture frame designed to feel less like a screen and more like a framed moment. Built on ESP32, it pairs locally, hosts its own admin interface, and refreshes gently — honoring the nature of e-paper and the rhythm of real life.
