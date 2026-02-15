@@ -13,8 +13,8 @@ V1 is designed to be clean, modular, and upgrade-friendly.
 1. [Adafruit ESP32-S3 Reverse TFT Feather - 4MB Flash, 2MB PSRAM, STEMMA QT](https://www.adafruit.com/product/5691)
 2. [7.3inch_e-Paper_HAT_(E)](https://www.waveshare.com/wiki/7.3inch_e-Paper_HAT_(E))
 3. microSD SPI module
- * [UMLIFE Micro SD SDHC TF Card Adapter Reader Module with SPI Interface Level Conversion Chip Compatible with Arduino Raspberry PI 10pcs](https://a.co/d/0bvY8AvM)
- * [2PCS Micro SD Card Module TF Card Memory Storage Adapter Reader Board SPI Interface with Integrated Circuit Breakout for Arduino for Raspberry Pi](https://a.co/d/0eVf8N4y)
+     * [UMLIFE Micro SD SDHC TF Card Adapter Reader Module with SPI Interface Level Conversion Chip Compatible with Arduino Raspberry PI 10pcs](https://a.co/d/0bvY8AvM)
+     * [2PCS Micro SD Card Module TF Card Memory Storage Adapter Reader Board SPI Interface with Integrated Circuit Breakout for Arduino for Raspberry Pi](https://a.co/d/0eVf8N4y)
 4. [MakerHawk 3.7V 3000mAh LiPo Battery](https://a.co/d/0hyACJzb)
 5. Passive NFC tag (optional)
 
